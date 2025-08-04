@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Advanced To-Do App</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>🌟 My Creative To-Do App</h1>
+
+    <div class="controls">
+      <input type="text" id="searchInput" placeholder="🔍 Search tasks..." onkeyup="searchTasks()">
+      <select id="filter" onchange="filterTasks()">
+        <option value="all">All</option>
+        <option value="completed">Completed</option>
+        <option value="pending">Pending</option>
+      </select>
+      <select id="sort" onchange="sortTasks()">
+        <option value="newest">Sort: Newest</option>
+        <option value="oldest">Sort: Oldest</option>
+      </select>
+    </div>
+
+    <div class="input-area">
+      <input type="text" id="taskInput" placeholder="Enter task..." />
+      <input type="datetime-local" id="taskDateTime" />
+      <select id="priority">
+        <option value="low">Low 🔵</option>
+        <option value="medium">Medium 🟡</option>
+        <option value="high">High 🔴</option>
+      </select>
+      <button onclick="addTask()">➕ Add Task</button>
+    </div>
+
+    <ul id="taskList"></ul>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
